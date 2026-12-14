@@ -97,7 +97,7 @@ export function LeftPanel() {
           <div style={{ position: "absolute", left: "4px", top: "6px", bottom: "6px", width: "1px", background: "var(--border)" }} />
           {[
             { year: "2024–Now", degree: "PhD in Bioinformatics", institution: "Federal University of Minas Gerais, Brazil", ongoing: true },
-            { year: "2024–Now", degree: "MBA in Software Engineering", institution: "University of São Paulo, Brazil", ongoing: true },
+            { year: "2024–2026", degree: "MBA in Software Engineering", institution: "University of São Paulo, Brazil", ongoing: false },
             { year: "2024–2026", degree: "MBA in Data Science & Analytics", institution: "Pontifical Catholic University of Rio de Janeiro, Brazil", ongoing: false },
             { year: "2022–2024", degree: "MSc in Genetics & Molecular Biology", institution: "Federal University of Pernambuco, Brazil", ongoing: false },
             { year: "2014–2022", degree: "BSc in Biomedical Sciences", institution: "Federal University of Pernambuco, Brazil", ongoing: false },

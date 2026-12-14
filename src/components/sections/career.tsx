@@ -74,10 +74,10 @@ const education = [
       "Focusing on machine learning for the identification and design of antimicrobial peptides and the analysis of immune-related biological compounds encoded in multi-omic data. Currently developing scalable in silico methods for the generation of antimicrobial compounds using Transformer-based models.",
   },
   {
-    degree: "MBA in Software Engineering (Ongoing)",
+    degree: "MBA in Software Engineering (2026)",
     institution: "University of São Paulo (USP), São Paulo, Brazil",
     description:
-      "Curriculum encompasses full-stack development using Python and JavaScript, microservices architecture, DevOps methodologies, cloud computing with Docker and Kubernetes, information security, and data engineering.",
+      "Curriculum encompassed full-stack development using Python and JavaScript, microservices architecture, DevOps methodologies, cloud computing with Docker and Kubernetes, information security, and data engineering.",
   },
   {
     degree: "Specialization in Data Science and Analytics (2026)",

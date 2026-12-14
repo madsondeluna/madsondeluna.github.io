@@ -39,7 +39,7 @@ export const CV: Record<Locale, Copy> = {
     },
     intro: [
       "Sou doutorando em Bioinformática na Universidade Federal de Minas Gerais, onde trabalho com engenharia de software, aprendizado de máquina, ômicas, biologia estrutural e quimioinformática. A pesquisa aplica algoritmos de aprendizado profundo, com foco em modelos generativos, para caracterizar e desenhar peptídeos antimicrobianos inspirados no sistema imune de organismos diversos, com o objetivo de gerar candidatos terapêuticos contra a resistência antimicrobiana por métodos in silico escaláveis.",
-      "Sou Nextflow Ambassador, especialista em Ciência de Dados e Analytics pela PUC-Rio e aluno de MBA em Engenharia de Software na USP. Essa combinação cobre análise de dados, fluxos de trabalho reprodutíveis, aprendizado de máquina, governança de dados e arquitetura de software.",
+      "Sou Nextflow Ambassador, especialista em Ciência de Dados e Analytics pela PUC-Rio e tenho MBA em Engenharia de Software pela USP. Essa combinação cobre análise de dados, fluxos de trabalho reprodutíveis, aprendizado de máquina, governança de dados e arquitetura de software.",
       "No mestrado em Genética e Biologia Molecular pela UFPE desenvolvi o AMPidentifier, ferramenta automatizada baseada em aprendizado de máquina que identifica sequências antimicrobianas em dados genômicos e proteômicos. Antes disso, me formei em Biomedicina pela UFPE, com ênfase em Bioinformática e Patologia Clínica, com estágios em hospital, em laboratórios de biologia molecular e em centros de pesquisa.",
     ],
     experience: [
@@ -55,7 +55,7 @@ export const CV: Record<Locale, Copy> = {
     ],
     education: [
       { degree: "Doutorado em Bioinformática, em andamento", institution: "Universidade Federal de Minas Gerais (UFMG), Belo Horizonte, MG" },
-      { degree: "MBA em Engenharia de Software, em andamento", institution: "Universidade de São Paulo (USP), São Paulo, SP" },
+      { degree: "MBA em Engenharia de Software, 2026", institution: "Universidade de São Paulo (USP), São Paulo, SP" },
       { degree: "Especialização em Ciência de Dados e Analytics, 2026", institution: "Pontifícia Universidade Católica do Rio de Janeiro (PUC-Rio), Rio de Janeiro, RJ" },
       { degree: "Mestrado em Genética e Biologia Molecular, ênfase em Bioinformática, 2024", institution: "Universidade Federal de Pernambuco (UFPE), Recife, PE" },
       { degree: "Bacharelado em Biomedicina, ênfase em Patologia Clínica e Bioinformática, 2022", institution: "Universidade Federal de Pernambuco (UFPE), Recife, PE" },
@@ -97,7 +97,7 @@ export const CV: Record<Locale, Copy> = {
     },
     intro: [
       "Soy doctorando en Bioinformática en la Universidad Federal de Minas Gerais, donde trabajo con ingeniería de software, aprendizaje automático, ómicas, biología estructural y quimioinformática. La investigación aplica algoritmos de aprendizaje profundo, con énfasis en modelos generativos, para caracterizar y diseñar péptidos antimicrobianos inspirados en el sistema inmune de organismos diversos, con el objetivo de generar candidatos terapéuticos contra la resistencia antimicrobiana mediante métodos in silico escalables.",
-      "Soy Nextflow Ambassador, especialista en Ciencia de Datos y Analytics por la PUC-Rio y estudiante de MBA en Ingeniería de Software en la USP. Esa combinación cubre análisis de datos, flujos de trabajo reproducibles, aprendizaje automático, gobernanza de datos y arquitectura de software.",
+      "Soy Nextflow Ambassador, especialista en Ciencia de Datos y Analytics por la PUC-Rio y tengo un MBA en Ingeniería de Software por la USP. Esa combinación cubre análisis de datos, flujos de trabajo reproducibles, aprendizaje automático, gobernanza de datos y arquitectura de software.",
       "En la maestría en Genética y Biología Molecular por la UFPE desarrollé AMPidentifier, una herramienta automatizada basada en aprendizaje automático que identifica secuencias antimicrobianas en datos genómicos y proteómicos. Antes me gradué en Biomedicina por la UFPE, con énfasis en Bioinformática y Patología Clínica, con prácticas en hospital, en laboratorios de biología molecular y en centros de investigación.",
     ],
     experience: [
@@ -113,7 +113,7 @@ export const CV: Record<Locale, Copy> = {
     ],
     education: [
       { degree: "Doctorado en Bioinformática, en curso", institution: "Universidad Federal de Minas Gerais (UFMG), Belo Horizonte, Brasil" },
-      { degree: "MBA en Ingeniería de Software, en curso", institution: "Universidad de São Paulo (USP), São Paulo, Brasil" },
+      { degree: "MBA en Ingeniería de Software, 2026", institution: "Universidad de São Paulo (USP), São Paulo, Brasil" },
       { degree: "Especialización en Ciencia de Datos y Analytics, 2026", institution: "Pontificia Universidad Católica de Río de Janeiro (PUC-Rio), Río de Janeiro, Brasil" },
       { degree: "Maestría en Genética y Biología Molecular, énfasis en Bioinformática, 2024", institution: "Universidad Federal de Pernambuco (UFPE), Recife, Brasil" },
       { degree: "Licenciatura en Biomedicina, énfasis en Patología Clínica y Bioinformática, 2022", institution: "Universidad Federal de Pernambuco (UFPE), Recife, Brasil" },

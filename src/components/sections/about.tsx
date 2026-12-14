@@ -105,7 +105,7 @@ export function AboutSection() {
             </p>
             <p>
               Complementing my experience, I am a Nextflow Ambassador, a Specialist in Data
-              Science & Analytics, and currently an MBA student in Software Engineering. This
+              Science & Analytics, and hold an MBA in Software Engineering. This
               multidimensional focus expands my technical proficiency in strategic data analysis,
               reproducible workflows, advanced machine learning, and data governance, while
               simultaneously grounding my work in software architecture and engineering
